@@ -1,6 +1,9 @@
-streamlit
-torch
-torchvision
-numpy
-opencv-python-headless
-Pillow
+# CPU-only PyTorch: much smaller and lighter on memory than the default CUDA build.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.4,<3
+torchvision>=0.19,<1
+streamlit>=1.50,<2
+numpy>=1.26,<3
+pandas>=2.0,<4
+opencv-python-headless>=4.9,<6
+Pillow>=10.0,<13

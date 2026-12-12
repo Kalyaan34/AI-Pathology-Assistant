@@ -1,0 +1,11 @@
+.git
+.github
+**/__pycache__
+**/*.pyc
+.pytest_cache
+tests
+docs
+*.md
+!README.md
+herlev_model.pth
+Screenshot*.png

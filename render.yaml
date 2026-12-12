@@ -1,0 +1,11 @@
+# Render Blueprint: New > Blueprint > select this repository.
+services:
+  - type: web
+    name: ai-pathology-assistant
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    # PyTorch + three models need roughly 0.6-0.9 GB of RAM, so the 512 MB plans
+    # (free / starter) run out of memory. "standard" = 1 CPU, 2 GB RAM.
+    plan: standard
+    healthCheckPath: /_stcore/health
+    autoDeploy: true

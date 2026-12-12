@@ -1,0 +1,7 @@
+[server]
+# Microscopy crops are small; 50 MB is plenty and protects the server's memory.
+maxUploadSize = 50
+headless = true
+
+[browser]
+gatherUsageStats = false

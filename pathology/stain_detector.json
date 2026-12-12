@@ -1,0 +1,29 @@
+{
+ "coef": [
+  -2.918088,
+  -0.393011,
+  -0.111077,
+  -0.069961,
+  -0.05798,
+  -0.041065,
+  0.013145,
+  1.229489,
+  -0.255238,
+  -1.756685,
+  -4.239086,
+  -2.024616,
+  -3.118863,
+  2.553927,
+  4.343019,
+  5.263969,
+  2.920608,
+  -1.541663,
+  -1.481106,
+  6.172012,
+  3.009854,
+  3.671445
+ ],
+ "intercept": -6.990990948630107,
+ "features": "18-bin OpenCV hue histogram over stained pixels (S>25,V<235) + stained fraction + mean S + mean V (stained) + mean V (all), image resized to 96x96",
+ "trained_on": "500 SIPaKMeD test cell crops (Pap) vs 64 PatchCamelyon tiles x4 rotations (H&E)"
+}
